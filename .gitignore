@@ -1,0 +1,45 @@
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Logs
+*.log
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+
+# Temporary files
+*.tmp
+*.temp
+
+# Publish output
+publish/
+artifacts/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
